@@ -1,0 +1,32 @@
+# Defaults applied to every site using `name = "cadoles"`. Any key set in the
+# project's [project.theme] table takes precedence over the value here.
+extends: material
+
+logo: assets/cadoles/logo.png
+favicon: assets/cadoles/favicon.png
+
+font:
+  text: Roboto
+  code: JetBrains Mono
+
+palette:
+  - media: "(prefers-color-scheme)"
+    primary: custom
+    accent: custom
+    toggle:
+      icon: lucide/sun-moon
+      name: Switch to light mode
+  - media: "(prefers-color-scheme: light)"
+    scheme: default
+    primary: custom
+    accent: custom
+    toggle:
+      icon: lucide/sun
+      name: Switch to dark mode
+  - media: "(prefers-color-scheme: dark)"
+    scheme: slate
+    primary: custom
+    accent: custom
+    toggle:
+      icon: lucide/moon
+      name: Switch to system preference

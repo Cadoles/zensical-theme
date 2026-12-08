@@ -1,0 +1,5 @@
+[project]
+site_name = "Theme smoke test"
+
+[project.theme]
+name = "cadoles"

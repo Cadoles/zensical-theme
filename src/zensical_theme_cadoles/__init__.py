@@ -1,0 +1,1 @@
+"""Cadoles theme for Zensical."""

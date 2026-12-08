@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zensical-theme-cadoles"
+version = "0.1.0"
+description = "Cadoles theme for Zensical documentation sites."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["zensical>=0.1.5"]
+
+[project.urls]
+Repository = "https://github.com/Cadoles/zensical-theme"
+
+# Zensical loads installed themes through the MkDocs theme entry point.
+[project.entry-points."mkdocs.themes"]
+cadoles = "zensical_theme_cadoles"
+
+[tool.setuptools.package-data]
+zensical_theme_cadoles = ["*.yml", "*.html", "assets/cadoles/*"]

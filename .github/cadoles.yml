@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://cadoles.github.io/standards/schemas/manifest.schema.json
+standards: v0
+type: library
+languages: []
+maturity: experimental
+license: GPL-3.0-or-later
+docs:
+  site: false
+exceptions: []

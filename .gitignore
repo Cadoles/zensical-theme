@@ -1,0 +1,13 @@
+# Personal agent settings (AI-004)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Smoke-test site output
+tests/site/site/
