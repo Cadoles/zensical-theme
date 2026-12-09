@@ -1,8 +1,5 @@
 # yaml-language-server: $schema=https://cadoles.github.io/standards/schemas/manifest.schema.json
 standards: v0
-type: library
-maturity: experimental
-experimental_until: 2027-06-30
 docs:
   site: false
 exceptions:
