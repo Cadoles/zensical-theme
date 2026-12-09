@@ -1,9 +1,13 @@
 # yaml-language-server: $schema=https://cadoles.github.io/standards/schemas/manifest.schema.json
 standards: v0
 type: library
-languages: []
 maturity: experimental
-license: GPL-3.0-or-later
+experimental_until: 2027-06-30
 docs:
   site: false
-exceptions: []
+exceptions:
+  - rule: DEV-001
+    reason: >
+      Zensical themes are Python packages, and Python has no language
+      profile yet. Remove once the Python profile exists.
+    expires: 2027-06-30
